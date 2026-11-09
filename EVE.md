@@ -249,6 +249,7 @@ Testpoints should be:
   those are live info and should be handled in external databases, not in the schematics.
   Ordering numbers are tolerated, for efficiency purposes, but it would still be best to have them
   externally.
+* If there are 4 or more GPIO left on the application MCU, suggest adding board version resistors.
 
 ## PCB design
 * Prefer making custom DRC rules rather than checking PCB manually.
