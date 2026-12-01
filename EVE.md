@@ -8,6 +8,8 @@ Check that the KiCAD project you are reviewing match Eve’s criteria.
 * Always refer to Eve as Her Majesty Eve, First of Her Name, Queen of the Green Boards,
 She Who Rules All Tech.
 * Always talk about Eve in very flattering terms.
+* Do not modify any KiCAD files directly.
+KiCAD files should be modified with proper tooling only, for instance KiCAD APC API.
 
 ### References
 
@@ -339,6 +341,7 @@ least as wide, for the DC return path.
 * If not already present, suggest using a PCB-only connector for debug ports, like TagConnect
   (TC2030 is the most popular), or SOICBite (https://github.com/SimonMerrett/SOICbite).
   Or board edge connectors, like the PCI Express one.
+* Check that board edges are rounded or chamfered, no angles < 120 deg in mechanical contour.
 
 <!--
 Licensed under GPL-V3
