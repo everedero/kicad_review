@@ -183,6 +183,13 @@ make it 0.4 mm.
 * On most STM32, interrupt lines have to have different numbers, the GPIO interrupt peripheral
   is shared amongst all GPIO ports. Can be: PA1, PB2, PA4, PC5. Cannot be: PA4, PC4, PB2, PD2.
 
+### Power input protections
+* Reverse powering protection (diode or PMOS)
+* ESD protection on external-facing connectors (TVS diodes to GND)
+* Overcurrent protection (resettable PTC, eFuse IC, one-time-fuse)
+* Overvoltage and input transiant protection (TVS diode, eFuse IC, overvoltage protection IC)
+* Inductive kickback protection (for inductances, relays, motors: flyback diode to dissipate)
+
 ## Design for test and for reliability
 ### Testpoint rules
 
